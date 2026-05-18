@@ -11,3 +11,5 @@
 
 ## [0.1.0] — 2026-05-17
 - chore: bootstrap
+
+<!-- fix(stealth): defensive copy of meta_pub bytes in sender der -->
