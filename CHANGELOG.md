@@ -1,0 +1,13 @@
+# Changelog
+
+## [0.3.0] — 2026-06-01
+- feat(sign): raw-scalar Schnorr-style ed25519
+- feat(stealth): ECDH derivation + recovery
+- test: 22 vitest cases — round-trip, isolation, sign/verify
+
+## [0.2.0] — 2026-05-23
+- feat(keys): meta-key generation
+- feat(bytes): LE helpers
+
+## [0.1.0] — 2026-05-17
+- chore: bootstrap
