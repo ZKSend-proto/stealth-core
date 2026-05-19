@@ -13,3 +13,4 @@
 - chore: bootstrap
 
 <!-- fix(stealth): defensive copy of meta_pub bytes in sender der -->
+<!-- refactor(stealth): inline modL helper for hot path -->
