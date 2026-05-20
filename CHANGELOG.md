@@ -16,3 +16,4 @@
 <!-- refactor(stealth): inline modL helper for hot path -->
 <!-- test(sign): tampered message fails verification -->
 <!-- test(sign): wrong pub fails verification -->
+<!-- chore: bump @noble/curves to ^1.6.0 -->
