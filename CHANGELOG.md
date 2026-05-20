@@ -18,3 +18,4 @@
 <!-- test(sign): wrong pub fails verification -->
 <!-- chore: bump @noble/curves to ^1.6.0 -->
 <!-- docs(readme): clarify SDK vs core distinction -->
+<!-- perf(stealth): avoid double-decoding the meta_pub point -->
