@@ -17,3 +17,4 @@
 <!-- test(sign): tampered message fails verification -->
 <!-- test(sign): wrong pub fails verification -->
 <!-- chore: bump @noble/curves to ^1.6.0 -->
+<!-- docs(readme): clarify SDK vs core distinction -->
