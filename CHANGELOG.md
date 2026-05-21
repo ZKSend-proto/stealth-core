@@ -22,3 +22,4 @@
 <!-- test(stealth): 50 iterations of round-trip property check -->
 <!-- fix(keys): reject seeds with wrong length earlier -->
 <!-- ci: cache npm — opt-out for now, lockfile missing -->
+<!-- chore: add dependabot config for npm + actions -->
