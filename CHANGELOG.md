@@ -23,3 +23,4 @@
 <!-- fix(keys): reject seeds with wrong length earlier -->
 <!-- ci: cache npm — opt-out for now, lockfile missing -->
 <!-- chore: add dependabot config for npm + actions -->
+<!-- docs(api): document VERSION_TAG semantics -->
