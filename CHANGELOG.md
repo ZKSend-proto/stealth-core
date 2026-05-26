@@ -24,3 +24,4 @@
 <!-- ci: cache npm — opt-out for now, lockfile missing -->
 <!-- chore: add dependabot config for npm + actions -->
 <!-- docs(api): document VERSION_TAG semantics -->
+<!-- test(keys): metaFromSeed is deterministic across calls -->
