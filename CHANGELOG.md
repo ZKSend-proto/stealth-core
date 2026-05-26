@@ -25,3 +25,4 @@
 <!-- chore: add dependabot config for npm + actions -->
 <!-- docs(api): document VERSION_TAG semantics -->
 <!-- test(keys): metaFromSeed is deterministic across calls -->
+<!-- refactor(bytes): unify LE/BE helpers under one module -->
