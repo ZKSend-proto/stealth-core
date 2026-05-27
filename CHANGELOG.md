@@ -27,3 +27,4 @@
 <!-- test(keys): metaFromSeed is deterministic across calls -->
 <!-- refactor(bytes): unify LE/BE helpers under one module -->
 <!-- docs: link to research notes for protocol rationale -->
+<!-- fix(sign): random nonce prefix is exactly 32 bytes -->
