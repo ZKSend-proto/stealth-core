@@ -31,3 +31,4 @@
 <!-- test: ephemeral pubs are non-identical across calls -->
 <!-- perf(sign): skip second sha512 if first hash unused -->
 <!-- chore: release v0.2.0 -->
+<!-- chore: release v0.3.0 -->
