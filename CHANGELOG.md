@@ -30,3 +30,4 @@
 <!-- fix(sign): random nonce prefix is exactly 32 bytes -->
 <!-- test: ephemeral pubs are non-identical across calls -->
 <!-- perf(sign): skip second sha512 if first hash unused -->
+<!-- chore: release v0.2.0 -->
