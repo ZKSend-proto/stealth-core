@@ -34,3 +34,4 @@
 <!-- chore: release v0.3.0 -->
 <!-- docs: top-level README — link to stealth-sdk -->
 <!-- test: 64-iteration property test for sender↔recipient roundt -->
+<!-- fix(stealth): reject non-canonical point encodings -->
