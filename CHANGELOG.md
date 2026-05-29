@@ -36,3 +36,4 @@
 <!-- test: 64-iteration property test for sender↔recipient roundt -->
 <!-- fix(stealth): reject non-canonical point encodings -->
 <!-- ci: bump actions/checkout to v4 -->
+<!-- docs(security): add CVE disclosure timeline -->
